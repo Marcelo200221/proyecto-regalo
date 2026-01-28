@@ -1,0 +1,14 @@
+backend/*/__pycache__
+backend/*/*/__pycache__
+backend/*/*/*/__pycache__
+
+backend/*/.env
+
+backend/*/migrations
+
+backend/media
+
+frontend/node_modules/
+
+env
+
